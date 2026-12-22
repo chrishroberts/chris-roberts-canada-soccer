@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pathway to Profit — A Domestic Solidarity Framework for Canadian Soccer</title>
+<title>Pathway to Profit: A Domestic Solidarity Framework for Canadian Soccer</title>
+<meta name="description" content="A proposal by Chris Roberts for a Canadian training compensation and solidarity framework that pays youth clubs when the players they developed turn professional.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -73,7 +74,7 @@ header.hero{position:relative;overflow:hidden;border-top:none;padding:110px 0 96
 .btn.gold:hover{background:#F7C85B}
 .btn.ghost{border-color:var(--line);color:var(--chalk)}
 .btn.ghost:hover{border-color:var(--payout);color:var(--payout)}
-.hero .tag{display:inline-flex;gap:9px;align-items:center;margin-top:44px;font-family:'Space Grotesk';font-size:13px;color:var(--mist)}
+.hero .tag{display:block;margin-top:44px;font-family:'Space Grotesk';font-size:13px;color:var(--mist)}
 .hero .tag b{color:var(--chalk)}
 
 /* ---------- problem ---------- */
@@ -203,7 +204,7 @@ input[type=range]{width:100%;accent-color:var(--payout);height:32px;cursor:point
 .faq-item.open .faq-q .plus{transform:rotate(45deg)}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
 .faq-a p{padding:0 22px 20px;color:var(--chalk-dim);font-size:14.5px;margin:0}
-.faq-item.open .faq-a{max-height:400px}
+.faq-item.open .faq-a{max-height:900px}
 
 /* ---------- comparison table ---------- */
 .cmp-wrap{overflow-x:auto;margin-top:40px;border:1px solid var(--line);border-radius:var(--radius)}
@@ -218,12 +219,27 @@ table.cmp tr:last-child td{border-bottom:none}
 #momentumGrid{grid-template-columns:repeat(4,1fr)}
 @media(max-width:940px){#momentumGrid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){#momentumGrid{grid-template-columns:1fr}}
-.aud-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}
+.aud-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:42px}
 @media(max-width:780px){.aud-grid{grid-template-columns:1fr}}
 .aud{background:var(--pitch2);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
 .aud h3{font-family:'Anton';font-size:21px;text-transform:uppercase;margin-bottom:10px}
 .aud p{font-size:14.5px;color:var(--chalk-dim)}
 .aud .k{color:var(--payout);font-family:'Space Grotesk';font-weight:700}
+
+/* ---------- alignment ---------- */
+.align-list{margin-top:42px;border-top:1px solid var(--line)}
+.align{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--line)}
+.align .k{display:block;font-family:'Space Grotesk';font-size:13px;font-weight:700;margin-bottom:8px}
+.align .said .k{color:var(--maple)}
+.align .adds .k{color:var(--payout)}
+.align p{font-size:15.5px;color:var(--chalk-dim)}
+.align p b{color:var(--chalk)}
+.align a,.sources a{color:var(--chalk);text-decoration-color:var(--payout-dim);text-underline-offset:3px}
+.align a:hover,.sources a:hover{color:var(--payout)}
+.align .src{display:block;font-size:13px;color:var(--mist);margin-top:8px}
+@media(max-width:720px){.align{grid-template-columns:1fr;gap:16px}}
+.sources{margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
+.sources ul{padding-left:18px;margin-top:8px;display:flex;flex-direction:column;gap:6px;max-width:720px}
 
 /* ---------- pillars ---------- */
 .pillars{margin-top:42px;border-top:1px solid var(--line)}
@@ -244,7 +260,7 @@ footer p{max-width:720px}
   <div class="wrap nav-in">
     <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>Pathway&nbsp;to&nbsp;Profit</a>
     <div class="nav-links">
-      <a href="#momentum">Momentum</a>
+      <a href="#alignment">Why now</a>
       <a href="#problem">The problem</a>
       <a href="#pathway">The pathway</a>
       <a href="#simulator">Simulator</a>
@@ -259,30 +275,56 @@ footer p{max-width:720px}
     <div class="arc"></div><div class="arc a2"></div>
   </div>
   <div class="wrap">
-    <span class="eyebrow">A proposal for Canada Soccer · July 2026 · By Chris Roberts</span>
+    <span class="eyebrow">A proposal for Canada Soccer · Updated December 2026 · By Chris Roberts</span>
     <h1 class="display"><span class="up">Talent flows up.</span><br><span class="back">Money flows back.</span></h1>
-    <p class="sub">A domestic training compensation and solidarity framework that pays Canadian youth clubs when the players they developed turn professional — funded by the transfer market, administered on the National Soccer Registry, and required to cut registration fees.</p>
+    <p class="sub">A domestic training compensation and solidarity framework that pays Canadian youth clubs when the players they developed turn professional. It is funded by the transfer market, administered through the National Registration System, and required to cut registration fees.</p>
     <div class="cta-row">
       <a class="btn gold" href="#simulator">Run the financial simulator</a>
       <a class="btn ghost" href="#pathway">See the pathway</a>
     </div>
-    <div class="tag data">Built on <b>FIFA RSTP Art. 21 · Annexe 5</b> &nbsp;·&nbsp; Backed by a <b>$1B federal sport investment</b> (July 2026) &nbsp;·&nbsp; Delivered on the <b>National Soccer Registry</b></div>
+    <div class="tag data">Built on <b>FIFA RSTP Art. 21 · Annexe 5</b> &nbsp;·&nbsp; Responds to Canada Soccer's <b>October 2026 whitepaper</b> &nbsp;·&nbsp; Designed for the <b>National Registration System</b></div>
   </div>
 </header>
+
+<section id="alignment">
+  <div class="wrap">
+    <span class="eyebrow gold">Why now</span>
+    <h2 class="display sec">Canada Soccer has<br>opened the door</h2>
+    <p class="prose">Since this proposal was first published in July, Canada Soccer has opened consultation on its next strategic plan, gone to market for a national registration platform, and put training compensation up for discussion. This framework is a worked response to all three.</p>
+    <div class="align-list">
+      <div class="align">
+        <div class="said"><span class="k">What Canada Soccer has said</span><p>The high performance whitepaper calls for <b>"a clear and effective training compensation framework"</b> to protect and encourage investment in professional academies.</p><a class="src" href="https://canadasoccer.com/wp-content/uploads/2026/10/Canada-Soccer-Future-of-High-Performance.pdf" target="_blank" rel="noopener">High performance whitepaper, October 2026 (consultation draft)</a></div>
+        <div class="adds"><span class="k">What this framework adds</span><p>A complete draft of that framework: triggers, rates, administration, and safeguards. It also extends the reward past professional academies to the licensed community clubs where players start.</p></div>
+      </div>
+      <div class="align">
+        <div class="said"><span class="k">What Canada Soccer has said</span><p>Phase 1 of the National Registration System covers <b>transfer management</b> and <b>registration fee collection and settlement</b>, on one national participant record aligned with FIFA standards.</p><a class="src" href="https://news.canadasoccer.com/canada-soccer-launches-rfp-for-national-registration-system" target="_blank" rel="noopener">National Registration System RFP, August 2026</a></div>
+        <div class="adds"><span class="k">What this framework adds</span><p>A use for that record that clubs can bank. The same training history that registers a player can calculate who gets paid. Specifying it early is simpler than adding it later.</p></div>
+      </div>
+      <div class="align">
+        <div class="said"><span class="k">What Canada Soccer has said</span><p>The next strategic plan is exploring how to make participation <b>more affordable</b> and strengthen player pathways. A first draft is due in early 2027, with implementation from January 1, 2028.</p><a class="src" href="https://news.canadasoccer.com/canada-soccer-community-update-shaping-our-next-chapter" target="_blank" rel="noopener">Strategic plan update, October 2026</a></div>
+        <div class="adds"><span class="k">What this framework adds</span><p>One mechanism that serves both goals. Payments reward development, and the Access Covenant sends at least 25% of them to fee relief. A 2027 pilot would give the 2028 plan real results to build on.</p></div>
+      </div>
+      <div class="align">
+        <div class="said"><span class="k">What Canada Soccer has said</span><p>Canada Rising has passed its $25M goal, with cash and commitments <b>approaching $30M</b>. The approved 2027 budget projects a net deficit of about <b>$847,000</b> after a strong 2026.</p><a class="src" href="https://news.canadasoccer.com/community-update-a-transformative-year" target="_blank" rel="noopener">Community update, December 9, 2026</a></div>
+        <div class="adds"><span class="k">What this framework adds</span><p>A development payment that comes from the professional game each time a player moves up, so it can recur without a new gift or a new budget line. Start-up funding is needed once.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="momentum">
   <div class="wrap">
     <span class="eyebrow gold">The window</span>
     <h2 class="display sec">The world is already<br>watching Canada</h2>
-    <p class="prose">Co-hosting the 2026 FIFA World Cup produced the best-reviewed Canadian soccer moment on record — and a fanbase openly asking what comes next. This proposal is built to convert that attention into permanent governance value, not let it fade with the tournament.</p>
+    <p class="prose">Co-hosting the 2026 FIFA World Cup produced the best-reviewed Canadian soccer moment on record, and a fanbase openly asking what comes next. This proposal is built to turn that attention into permanent governance value.</p>
     <div class="stat-grid" id="momentumGrid">
       <div class="stat gold">
         <div class="big data">$1 Billion</div>
-        <div class="lbl">Federal investment in sport announced by PM Mark Carney on July 19, 2026 — the largest in Canadian history — explicitly backing the Canada Soccer National Training Centre and funding talent "from playground to podium."</div>
+        <div class="lbl">Federal investment in sport announced by PM Mark Carney on July 19, 2026, the largest in Canadian history. It explicitly backs the Canada Soccer National Training Centre and funds talent "from playground to podium."</div>
       </div>
       <div class="stat gold">
         <div class="big data">#1 &amp; #3</div>
-        <div class="lbl">Vancouver and Toronto's independent Sports Illustrated rankings among all 16 World Cup host cities — Canada supplied 2 of the tournament's 3 best-reviewed experiences, separated only by Seattle.</div>
+        <div class="lbl">Vancouver and Toronto's independent Sports Illustrated rankings among all 16 World Cup host cities. Canada supplied 2 of the tournament's 3 best-reviewed experiences, separated only by Seattle.</div>
       </div>
       <div class="stat">
         <div class="big data">122 → 26</div>
@@ -290,10 +332,10 @@ footer p{max-width:720px}
       </div>
       <div class="stat">
         <div class="big data">80,000+</div>
-        <div class="lbl">Members of r/CanadaSoccer alone — a fanbase already debating, in public, what structural reform takes the program from top-30 to top-15 or top-10 for good.</div>
+        <div class="lbl">Members of r/CanadaSoccer alone, a fanbase already debating, in public, what structural reform takes the program from top-30 to top-15 or top-10 for good.</div>
       </div>
     </div>
-    <p class="prose" style="margin-top:28px">A World Cup ranking bump is historically temporary unless the pipeline behind it gets deeper. Two days after the tournament closed, the federal government put real capital behind that idea — which means the Transition Fund this framework needs may not have to come from Canada Soccer's own surplus alone. The federation that aligns a ready-built reform with a funding priority the Prime Minister has already announced converts a moment into a mandate; the one that waits for a quieter budget cycle gets a memo instead of a headline.</p>
+    <p class="prose" style="margin-top:28px">A World Cup ranking bump is historically temporary unless the pipeline behind it gets deeper. On the day of the final, the federal government put real capital behind that idea, which means the Transition Fund this framework needs may not have to come from Canada Soccer's own surplus alone.</p>
   </div>
 </section>
 
@@ -301,11 +343,11 @@ footer p{max-width:720px}
   <div class="wrap">
     <span class="eyebrow">The problem</span>
     <h2 class="display sec">The pyramid is funded<br>by parents' invoices</h2>
-    <p class="prose">Competitive youth soccer in Canada is a <b>pay-to-play</b> system: the family is the only investor in a player's development. The club that builds a professional's technical foundation between ages eight and fifteen captures none of the value it creates — unless the player later transfers <b>internationally</b>, where FIFA's rules already send five percent back. Inside Canada, the same move returns nothing.</p>
+    <p class="prose">Competitive youth soccer in Canada is a <b>pay-to-play</b> system: the family is the only investor in a player's development. The club that builds a professional's technical foundation between ages eight and fifteen captures none of the value it creates unless the player later transfers <b>internationally</b>, where FIFA's rules already send five percent back. Inside Canada, the same move returns nothing.</p>
     <div class="stat-grid">
       <div class="stat">
-        <div class="big data">$2,000–$5,000</div>
-        <div class="lbl">What families pay per season for competitive club soccer in Canada — before travel, camps, and private training.</div>
+        <div class="big data">$800 to $1,500</div>
+        <div class="lbl">What competitive youth soccer typically costs a family each year, reaching $10,000 in some cases, according to the <a href="https://foundation.canadasoccer.com/impact/" target="_blank" rel="noopener">Canada Soccer Foundation</a>.</div>
       </div>
       <div class="stat">
         <div class="big data">$0</div>
@@ -338,12 +380,12 @@ footer p{max-width:720px}
           <div class="t-name">International transfer</div>
           <div class="t-desc">A Canadian-trained player is sold abroad. FIFA's solidarity mechanism and training compensation already apply.</div>
         </div>
-        <div class="earns">Pays 5% back to every Canadian training club, ages 12–23 — already law, already honoured by Canada.</div>
+        <div class="earns">Pays 5% back to every Canadian training club, ages 12–23. Already in force, already honoured by Canada.</div>
       </div>
 
       <div class="tier pro">
         <div>
-          <div class="t-name">Professional — CPL · MLS · NSL</div>
+          <div class="t-name">Professional: CPL · MLS · NSL</div>
           <div class="t-desc">First professional contracts and domestic transfers between Canadian clubs.</div>
         </div>
         <div class="earns">Proposed: pays domestic training compensation on first contracts and 5% domestic solidarity on transfer fees.</div>
@@ -368,7 +410,7 @@ footer p{max-width:720px}
       <div class="tier">
         <div>
           <div class="t-name">Licensed youth clubs</div>
-          <div class="t-desc">Clubs graded under Canada Soccer's Club Licensing Program — Quality Soccer Provider up to the National Youth Club Licence.</div>
+          <div class="t-desc">Clubs graded under Canada Soccer's Club Licensing Program, from Quality Soccer Provider up to the National Youth Club Licence.</div>
         </div>
         <div class="earns">Licence tier sets the training-compensation rate: up to $1,500 per training season per professional produced.</div>
       </div>
@@ -378,7 +420,7 @@ footer p{max-width:720px}
           <div class="t-name">Grassroots &amp; community clubs</div>
           <div class="t-desc">Where every Canadian professional starts. Today: funded entirely by registration fees.</div>
         </div>
-        <div class="earns">Receives payments for training seasons from age 12 — and commits 25% of proceeds to fee relief under the Access Covenant.</div>
+        <div class="earns">Receives payments for training seasons from age 12, and commits 25% of proceeds to fee relief under the Access Covenant.</div>
       </div>
     </div>
   </div>
@@ -388,7 +430,7 @@ footer p{max-width:720px}
   <div class="wrap">
     <span class="eyebrow gold">Financial simulator</span>
     <h2 class="display sec">Follow the money<br>back down</h2>
-    <p class="prose">Set a transfer fee, sketch the player's journey from age 12 to 23, and watch the 5% solidarity pool distribute to each training club — using the exact age-weighting in FIFA RSTP Annexe 5, which this framework adopts domestically.</p>
+    <p class="prose">Set a transfer fee, sketch the player's journey from age 12 to 23, and watch the 5% solidarity pool distribute to each training club, using the exact age-weighting in FIFA RSTP Annexe 5, which this framework adopts domestically.</p>
 
     <div class="sim-shell">
       <div class="panel">
@@ -424,7 +466,7 @@ footer p{max-width:720px}
         </div>
         <div class="dist" id="dist"></div>
         <div class="method">
-          Method: 5% of the fee is deducted and split by training season — 5% of the pool per season for ages 12–15, 10% per season for ages 16–23 (FIFA RSTP Annexe 5). Shares for unassigned seasons are shown as unallocated; under FIFA practice they are retained or redirected to youth development. The Canada Soccer admin fee shown above applies only to the proposed domestic pool (Pillar 1), not to Canada's existing international solidarity obligations, and is capped at 4% under the framework. Figures are illustrative, in CAD, and model the proposed domestic mirror of rules Canada already honours internationally.
+          Method: 5% of the fee is deducted and split by training season: 5% of the pool per season for ages 12–15, 10% per season for ages 16–23 (FIFA RSTP Annexe 5). Shares for unassigned seasons are shown as unallocated; under FIFA practice they are retained or redirected to youth development. The Canada Soccer admin fee shown above applies only to the proposed domestic pool (Pillar 1), not to Canada's existing international solidarity obligations, and is capped at 4% under the framework. Figures are illustrative, in CAD, and model the proposed domestic mirror of rules Canada already honours internationally.
         </div>
       </div>
     </div>
@@ -434,19 +476,23 @@ footer p{max-width:720px}
 <section id="audiences">
   <div class="wrap">
     <span class="eyebrow">Who this serves</span>
-    <h2 class="display sec">Three audiences,<br>one system</h2>
+    <h2 class="display sec">Four audiences,<br>one system</h2>
     <div class="aud-grid">
       <div class="aud">
         <h3>Players &amp; parents</h3>
-        <p>Your fees stop being the sport's only revenue. Under the <span class="k">Access Covenant</span>, at least 25% of every dollar a club receives must fund registration subsidies and fee relief — so each professional the system produces makes the game cheaper for the next family, not more expensive.</p>
+        <p>Your fees stop being the sport's only revenue. Under the <span class="k">Access Covenant</span>, at least 25% of every dollar a club receives must fund registration subsidies and fee relief, so each professional the system produces makes the game cheaper for the next family.</p>
       </div>
       <div class="aud">
         <h3>Youth clubs</h3>
-        <p>Player development becomes a <span class="k">revenue line</span>, not a donation. Clean registration records and a Club Licence set your rate: up to <span class="k">$1,500 per training season</span> when a player signs pro, plus your weighted share of 5% on every domestic and international transfer for life.</p>
+        <p>Player development becomes a <span class="k">revenue line</span>. Clean registration records and a Club Licence set your rate: up to <span class="k">$1,500 per training season</span> when a player signs pro, plus your weighted share of 5% on every domestic and international transfer for life.</p>
       </div>
       <div class="aud">
         <h3>Canada Soccer</h3>
-        <p>A one-time <span class="k">$1.0–1.5M</span> allocation from the 2026 surplus builds permanent market infrastructure on the National Soccer Registry. The recurring money is the professional game's, the administration self-funds, and licensing adoption accelerates because a licence now has a price tag attached.</p>
+        <p>A one-time <span class="k">$1.0–1.5M</span> start-up cost builds permanent market infrastructure on the National Registration System. The recurring money is the professional game's, administration is designed to self-fund, and a Club Licence gains a clear financial return.</p>
+      </div>
+      <div class="aud">
+        <h3>Donors &amp; partners</h3>
+        <p>The Canada Soccer Foundation already helps clubs offer <span class="k">financial assistance to players aged 9 to 15</span>. This framework is designed to work alongside that giving: a gift opens the door for a player today, and development payments help their club keep it open for the next one.</p>
       </div>
     </div>
   </div>
@@ -455,18 +501,18 @@ footer p{max-width:720px}
 <section id="board-value">
   <div class="wrap">
     <span class="eyebrow gold">The case for the board</span>
-    <h2 class="display sec">This isn't a pass-through.<br>It's a new asset.</h2>
-    <p class="prose">Every section so far makes the case for clubs and families. This one makes the case for Canada Soccer's own balance sheet and mandate — because that's what gets approved.</p>
+    <h2 class="display sec">A new asset<br>for the federation</h2>
+    <p class="prose">Every section so far makes the case for clubs and families. This one makes the case for Canada Soccer's own balance sheet and mandate.</p>
     <div class="value-rail">
       <div class="vcard">
         <div class="horizon">Short term<span class="yrs">2026–2027</span></div>
         <div>
           <ul>
-            <li>A funded, headline-ready governance reform announced inside the World Cup attention window</li>
-            <li>A natural fit for the federal government's new $1B sport investment — reduces or eliminates the need to draw the Transition Fund from Canada Soccer's own surplus</li>
+            <li>A ready-built answer to the training compensation question in Canada Soccer's own whitepaper</li>
+            <li>A natural fit for the federal government's new $1B sport investment, which could reduce the need to draw on Canada Soccer's own funds</li>
             <li>A concrete answer to the structural-change conversation already happening among fans</li>
-            <li>A new systemic-reform narrative for the Canada Rising $25M campaign, beyond another grant round</li>
-            <li>First-mover status: no Concacaf federation currently runs a FIFA-aligned domestic solidarity system</li>
+            <li>A next chapter for donors now that Canada Rising has passed its $25M goal: giving that starts a self-sustaining system</li>
+            <li>A chance to lead: we have not found another Concacaf federation running a FIFA-aligned domestic solidarity system</li>
           </ul>
           <span class="worth">Reputational capital + stronger donor case</span>
         </div>
@@ -476,7 +522,7 @@ footer p{max-width:720px}
         <div>
           <ul>
             <li>A new, perpetual revenue line for Canada Soccer via the capped administration fee on every distribution</li>
-            <li>Materially better National Soccer Registry data — a FIFA Connect compliance asset the federation needs anyway</li>
+            <li>Better registration data, because clubs have a financial reason to keep player records complete</li>
             <li>Faster Club Licensing adoption once a licence carries a quantifiable financial return</li>
             <li>Deeper domestic pipelines supporting CPL and NSL roster mandates already in place</li>
           </ul>
@@ -487,7 +533,7 @@ footer p{max-width:720px}
         <div class="horizon">Long term<span class="yrs">2030+</span></div>
         <div>
           <ul>
-            <li>A structurally deeper talent pool feeding both national teams — the actual mechanism behind a top-30-to-top-15/10 climb</li>
+            <li>A structurally deeper talent pool feeding both national teams, the mechanism behind a top-30-to-top-15/10 climb</li>
             <li>A stronger negotiating position for future media-rights and sponsorship renewals, built on product quality</li>
             <li>An exportable governance model Canada Soccer can point to in Concacaf and FIFA forums</li>
           </ul>
@@ -503,11 +549,11 @@ footer p{max-width:720px}
     <span class="eyebrow gold">The framework</span>
     <h2 class="display sec">Five pillars</h2>
     <div class="pillars">
-      <div class="pillar"><div class="no">1</div><div class="nm">Domestic Solidarity Contribution</div><div class="tx">5% of every domestic professional transfer fee, distributed to Canadian training clubs (ages 12–23) using FIFA's existing weighting. Adopted as a league sanctioning condition — the same governance mechanism the CPL already uses for its salary cap — not a rate imposed externally by Canada Soccer.</div></div>
-      <div class="pillar"><div class="no">2</div><div class="nm">Domestic Training Compensation</div><div class="tx">Fixed payments per training season when a player signs a first professional contract in Canada — $500 to $1,500 per season, tiered by the training club's Club Licensing status.</div></div>
-      <div class="pillar"><div class="no">3</div><div class="nm">Domestic Clearing House</div><div class="tx">A software layer on the National Soccer Registry: every player accrues an Electronic Player Passport; contract registration triggers automatic calculation, invoicing, collection, and disbursement with a public annual report.</div></div>
-      <div class="pillar"><div class="no">4</div><div class="nm">Transition Fund</div><div class="tx">$1.0–1.5M capitalizes the platform and a payment-guarantee float — sourced from the projected $6.55M 2026 surplus, the federal government's newly announced $1B sport investment, or a matching combination of both. Steady-state costs self-fund from a capped ≤4% administration fee.</div></div>
-      <div class="pillar"><div class="no">5</div><div class="nm">Access Covenant</div><div class="tx">Recipient clubs reinvest a minimum 25% of proceeds into registration-fee relief, verified through licensing renewals — the clause that turns a transfer-market policy into an anti-pay-to-play policy.</div></div>
+      <div class="pillar"><div class="no">1</div><div class="nm">Domestic Solidarity Contribution</div><div class="tx">5% of every domestic professional transfer fee, distributed to Canadian training clubs (ages 12–23) using FIFA's existing weighting. Adopted as a league sanctioning condition, the same governance mechanism the CPL already uses for its salary cap.</div></div>
+      <div class="pillar"><div class="no">2</div><div class="nm">Domestic Training Compensation</div><div class="tx">Fixed payments per training season when a player signs a first professional contract in Canada: $500 to $1,500 per season, tiered by the training club's Club Licensing status.</div></div>
+      <div class="pillar"><div class="no">3</div><div class="nm">Domestic Clearing House</div><div class="tx">A calculation and payment layer on the National Registration System now being procured: every player accrues an Electronic Player Passport; contract registration triggers automatic calculation, invoicing, collection, and disbursement with a public annual report.</div></div>
+      <div class="pillar"><div class="no">4</div><div class="nm">Transition Fund</div><div class="tx">$1.0–1.5M capitalizes the platform and a payment-guarantee float. Possible sources are federal sport funding, philanthropy, and Canada Soccer's 2026 surplus (budgeted at $6.6M and on track to exceed it), alone or matched. Steady-state costs self-fund from a capped ≤4% administration fee.</div></div>
+      <div class="pillar"><div class="no">5</div><div class="nm">Access Covenant</div><div class="tx">Recipient clubs reinvest a minimum 25% of proceeds into registration-fee relief, verified through licensing renewals. This is the clause that turns a transfer-market policy into an anti-pay-to-play policy.</div></div>
     </div>
     <div class="cta-row" style="margin-top:38px">
       <a class="btn gold" href="#simulator">Back to the simulator</a>
@@ -518,26 +564,44 @@ footer p{max-width:720px}
 <section id="faq">
   <div class="wrap">
     <span class="eyebrow">Before you ask</span>
-    <h2 class="display sec">The three objections<br>in the room</h2>
+    <h2 class="display sec">The objections<br>in the room</h2>
     <p class="prose">A proposal survives its first hearing if it has already answered the pushback. Tap each question.</p>
     <div class="faq-list" id="faqList">
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">
           <span>Hasn't this been proposed and rejected before?</span><span class="plus">+</span>
         </button>
-        <div class="faq-a"><p>No. Canada Soccer's current Rules and Regulations (November 2025) cover domestic transfers purely administratively — registration timelines, provincial approval, a processing fee. There is no provision anywhere for a training club to be paid on a domestic move or first contract. The mechanism has never existed to be rejected. The only real precedent runs the other way: Canada already honours FIFA's <em>international</em> solidarity mechanism today, most visibly in the Alphonso Davies transfer.</p></div>
+        <div class="faq-a"><p>We have found no record of it. Canada Soccer's current Rules and Regulations (November 2025) cover domestic transfers purely administratively: registration timelines, provincial approval, a processing fee. There is no provision anywhere for a training club to be paid on a domestic move or first contract. In October 2026 its high performance whitepaper went further and called for a training compensation framework. The closest precedent is international: Canada already honours FIFA's <em>international</em> solidarity mechanism today, most visibly in the Alphonso Davies transfer.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">
           <span>Doesn't this create antitrust exposure?</span><span class="plus">+</span>
         </button>
-        <div class="faq-a"><p>Less than the U.S. precedent people will cite, and the framework is built to keep it that way. The MLS Players Association's objection targeted a scheme MLS tried to impose unilaterally, touching player consent, inside one league. Here, payments run club-to-club only; Pillar 1 is adopted as a league sanctioning condition — how the CPL already runs its salary cap — not a Canada Soccer mandate; and Canada already complies with an economically identical international mechanism. A formal Competition Act opinion is still an explicit Phase 0 deliverable.</p></div>
+        <div class="faq-a"><p>Less than the U.S. precedent people will cite, and the framework is built to keep it that way. The MLS Players Association's objection targeted a scheme MLS tried to impose unilaterally, touching player consent, inside one league. Here, payments run club-to-club only; Pillar 1 is adopted as a league sanctioning condition, which is how the CPL already runs its salary cap; and Canada already complies with an economically identical international mechanism. A formal Competition Act opinion is still an explicit Phase 0 deliverable.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">
           <span>Is there a working precedent in North America?</span><span class="plus">+</span>
         </button>
-        <div class="faq-a"><p>Yes — MLS itself. The MLS NEXT Development Grant program already pays non-MLS academies when a player they developed reaches an MLS first team as a Homegrown player. The league most assumed to oppose this idea has voluntarily adopted its own version of it. The difference: MLS's version is a discretionary grant it can change or cancel; this framework is a fixed, registry-driven entitlement applied consistently across every Canadian club and league. See the comparison below.</p></div>
+        <div class="faq-a"><p>Yes, MLS itself. The MLS NEXT Development Grant program already pays non-MLS academies when a player they developed reaches an MLS first team as a Homegrown player. The league most assumed to oppose this idea has voluntarily adopted its own version of it. The difference: MLS's version is a discretionary grant it can change or cancel; this framework is a fixed, registry-driven entitlement applied consistently across every Canadian club and league. See the comparison below.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>The whitepaper is about professional academies. Why include community clubs?</span><span class="plus">+</span>
+        </button>
+        <div class="faq-a"><p>Because that is where players start. The whitepaper's reasoning is that clubs which spend resources developing a player should share in the value created later. FIFA's own solidarity rules apply that principle to every training club from age 12, professional or not. This framework follows FIFA's approach, ties rates to Club Licensing so standards rise with rewards, and gives the larger per-season shares to ages 16 and up, where academies do most of their work.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>With a deficit budgeted for 2027, who pays to start it?</span><span class="plus">+</span>
+        </button>
+        <div class="faq-a"><p>The start-up cost is $1.0–1.5M, once. It can be phased behind the National Registration System work already planned, and matched across federal, philanthropic, and federation sources. The payments themselves come from professional clubs when players sign or transfer, so they do not sit in Canada Soccer's operating budget. The first step is smaller still: a scoping phase with a legal opinion and a data review.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>FIFA's transfer rules change on January 1, 2027. Does that break the model?</span><span class="plus">+</span>
+        </button>
+        <div class="faq-a"><p>No. FIFA's 2027 regulations rewrite contract-breach compensation and the transfer certificate, and keep training compensation (Article 20, Annexe 4) and the solidarity mechanism (Article 21, Annexe 5) substantially as they were. The 5% pool and the age 12 to 23 weighting used here still apply.</p></div>
       </div>
     </div>
 
@@ -550,7 +614,7 @@ footer p{max-width:720px}
           <tr><td class="rowlabel">Trigger</td><td>International transfer only</td><td>Player reaches MLS first team as Homegrown</td><td>Domestic transfer or any first pro contract in Canada</td></tr>
           <tr><td class="rowlabel">Basis</td><td>FIFA RSTP, mandatory</td><td>League discretion, voluntary</td><td class="hilite">League-adopted rule, formula-based</td></tr>
           <tr><td class="rowlabel">Who's eligible</td><td>Any training club, ages 12–23</td><td>MLS NEXT Elite Academies only</td><td class="hilite">Any licensed Canadian club, ages 12–23</td></tr>
-          <tr><td class="rowlabel">Administered by</td><td>FIFA Clearing House</td><td>MLS, internally</td><td class="hilite">Canada Soccer, on the National Soccer Registry</td></tr>
+          <tr><td class="rowlabel">Administered by</td><td>FIFA Clearing House</td><td>MLS, internally</td><td class="hilite">Canada Soccer, on the National Registration System</td></tr>
           <tr><td class="rowlabel">Durability</td><td>Permanent (FIFA statute)</td><td>Can be changed or cancelled anytime</td><td class="hilite">Permanent, rules-based, reviewed biennially</td></tr>
           <tr><td class="rowlabel">Revenue to the federation</td><td>None</td><td>None</td><td class="hilite">Capped ≤4% admin fee on every distribution</td></tr>
         </tbody>
@@ -562,8 +626,19 @@ footer p{max-width:720px}
 <footer>
   <div class="wrap">
     <div class="fbrand">Pathway to Profit</div>
-    <p style="margin-bottom:14px">© 2026 Chris Roberts. All rights reserved. Prepared by Chris Roberts — former high-performance youth player (Ontario Youth Soccer League, 1991–2005; Ontario Cup Masters Division, Juventus, 2022), parent of two current grassroots players, and enterprise business and industry analysis consultant (Salesforce ecosystem, 12 years).</p>
-    <p>A companion to the full written proposal to Canada Soccer. Financial figures for existing mechanisms (2026 surplus projection, FIFA solidarity rules, pay-to-play cost ranges, the Davies precedent) are drawn from public reporting and FIFA regulations; framework rates and volumes are proposals for validation in Phase 0. All amounts CAD. Prepared July 2026.</p>
+    <p style="margin-bottom:14px">© 2026 Chris Roberts. All rights reserved. Prepared by Chris Roberts, former high-performance youth player (Ontario Youth Soccer League, 1991–2005; Ontario Cup Masters Division, Juventus, 2022), parent of two current grassroots players, and enterprise business and industry analysis consultant (Salesforce ecosystem, 12 years).</p>
+    <p>A companion to the full written proposal to Canada Soccer. This is an independent proposal and is not affiliated with or endorsed by Canada Soccer. Framework rates and volumes are proposals for validation in Phase 0. All amounts CAD. First published July 2026, updated December 22, 2026.</p>
+    <div class="sources"><b>Sources for the December update</b>
+      <ul>
+        <li><a href="https://canadasoccer.com/wp-content/uploads/2026/10/Canada-Soccer-Future-of-High-Performance.pdf" target="_blank" rel="noopener">Planning the Future of High Performance</a>, Canada Soccer consultation whitepaper, October 2026</li>
+        <li><a href="https://canadasoccer.com/wp-content/uploads/2026/10/Canada-Soccer-Strategic-Planning-Discussion-packet.pdf" target="_blank" rel="noopener">Strategic Planning Discussion Packet</a>, Canada Soccer, October 2026</li>
+        <li><a href="https://news.canadasoccer.com/canada-soccer-community-update-shaping-our-next-chapter" target="_blank" rel="noopener">Shaping our Next Chapter</a>, Canada Soccer, October 2026</li>
+        <li><a href="https://news.canadasoccer.com/canada-soccer-launches-rfp-for-national-registration-system" target="_blank" rel="noopener">National Registration System RFP</a>, Canada Soccer, August 26, 2026</li>
+        <li><a href="https://news.canadasoccer.com/community-update-a-transformative-year" target="_blank" rel="noopener">Community Update: A Transformative Year</a>, Canada Soccer, December 9, 2026</li>
+        <li><a href="https://foundation.canadasoccer.com/impact/" target="_blank" rel="noopener">Impact</a>, Canada Soccer Foundation</li>
+        <li><a href="https://legaljournal.fifa.com/index.php/fifa/article/download/15/25" target="_blank" rel="noopener">The FIFA RSTP 2027</a>, FIFA Legal Journal, No. 2/2026</li>
+      </ul>
+    </div>
   </div>
 </footer>
 
@@ -731,9 +806,9 @@ footer p{max-width:720px}
     var csaRow = document.createElement("div");
     csaRow.className = "csa-row";
     csaRow.innerHTML =
-      '<div class="d-head"><span class="d-name">Canada Soccer — Clearing House admin fee</span>' +
+      '<div class="d-head"><span class="d-name">Canada Soccer: Clearing House admin fee</span>' +
       '<span class="d-amt data">' + fmt(csaFee) + '</span></div>' +
-      '<div class="d-sub">Capped at 4% of the pool — the federation\'s own recurring revenue for operating the Clearing House, on top of every club payment above.</div>';
+      '<div class="d-sub">Capped at 4% of the pool. This is the federation\'s own recurring revenue for operating the Clearing House, on top of every club payment above.</div>';
     dist.appendChild(csaRow);
   }
 
